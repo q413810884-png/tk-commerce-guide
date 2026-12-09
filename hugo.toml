@@ -1,0 +1,30 @@
+baseURL = 'https://tk-commerce-guide.example.com/'
+languageCode = 'zh-cn'
+title = 'TK跨境电商实操指南'
+theme = 'PaperMod'
+
+[params]
+description = 'TikTok Shop 跨境电商实操指南 - 注册、选品、运营、变现一站式服务'
+keywords = ['TikTok Shop', 'TK跨境电商', 'TK运营', 'TK选品', 'TK物流']
+author = '悟之道'
+
+# 社交链接
+[[params.socialIcons]]
+name = 'github'
+url = 'https://github.com'
+
+[menu]
+[[menu.main]]
+name = '首页'
+url = '/'
+weight = 10
+
+[[menu.main]]
+name = '文章'
+url = '/posts/'
+weight = 20
+
+[[menu.main]]
+name = '关于'
+url = '/about/'
+weight = 30
