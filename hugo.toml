@@ -10,8 +10,8 @@ author = '悟之道'
 
 # 社交链接
 [[params.socialIcons]]
-name = 'github'
-url = 'https://github.com'
+name = 'youtube'
+url = 'https://youtube.com'
 
 [menu]
 [[menu.main]]
