@@ -28,3 +28,6 @@ weight = 20
 name = '关于'
 url = '/about/'
 weight = 30
+[params.analytics]
+[params.analytics.google]
+SiteVerificationTag = "HxyxnBqW-tpJ-ZUysv95px1wXFO3UxZWX_jA4q8GQt8"
