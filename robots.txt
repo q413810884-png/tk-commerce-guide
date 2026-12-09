@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://q413810884-png.github.io/tk-commerce-guide/sitemap.xml
