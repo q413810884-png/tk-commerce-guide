@@ -30,7 +30,7 @@ url = '/about/'
 weight = 30
 [params.analytics]
 [params.analytics.google]
-SiteVerificationTag = "HxyxnBqW-tpJ-ZUysv95px1wXFO3UxZWX_jA4q8GQt8"
+SiteVerificationTag = "2n7fE546G0ui8nlaw9mjWZC673gw1ZZryUgspEimliU"
 
 [outputFormats]
 [outputFormats.LLMS]
