@@ -1,0 +1,18 @@
+# TK跨境电商实操指南
+
+## Posts
+- [TK内容本地化：如何制作符合目标市场的素材](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E5%86%85%E5%AE%B9%E6%9C%AC%E5%9C%B0%E5%8C%96_%E5%A6%82%E4%BD%95%E5%88%B6%E4%BD%9C%E7%AC%A6%E5%90%88%E7%9B%AE%E6%A0%87%E5%B8%82%E5%9C%BA%E7%9A%84%E7%B4%A0%E6%9D%90/)
+- [TK多账号管理实操：避免关联的风控技巧](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E5%A4%9A%E8%B4%A6%E5%8F%B7%E7%AE%A1%E7%90%86%E5%AE%9E%E6%93%8D_%E9%81%BF%E5%85%8D%E5%85%B3%E8%81%94%E7%9A%84%E9%A3%8E%E6%8E%A7%E6%8A%80%E5%B7%A7/)
+- [TK品牌出海策略：从白牌到品牌的升级路径](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E5%93%81%E7%89%8C%E5%87%BA%E6%B5%B7%E7%AD%96%E7%95%A5_%E4%BB%8E%E7%99%BD%E7%89%8C%E5%88%B0%E5%93%81%E7%89%8C%E7%9A%84%E5%8D%87%E7%BA%A7%E8%B7%AF%E5%BE%84/)
+- [TK退货处理流程：降低损失的标准操作](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E9%80%80%E8%B4%A7%E5%A4%84%E7%90%86%E6%B5%81%E7%A8%8B_%E9%99%8D%E4%BD%8E%E6%8D%9F%E5%A4%B1%E7%9A%84%E6%A0%87%E5%87%86%E6%93%8D%E4%BD%9C/)
+- [TK客服话术模板：提升转化率的10个回复](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E5%AE%A2%E6%9C%8D%E8%AF%9D%E6%9C%AF%E6%A8%A1%E6%9D%BF_%E6%8F%90%E5%8D%87%E8%BD%AC%E5%8C%96%E7%8E%87%E7%9A%8410%E4%B8%AA%E5%9B%9E%E5%A4%8D/)
+- [TK店铺运营日历：全年营销节点规划](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E5%BA%97%E9%93%BA%E8%BF%90%E8%90%A5%E6%97%A5%E5%8E%86_%E5%85%A8%E5%B9%B4%E8%90%A5%E9%94%80%E8%8A%82%E7%82%B9%E8%A7%84%E5%88%92/)
+- [TK达人合作指南：如何找到靠谱的带货达人](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E8%BE%BE%E4%BA%BA%E5%90%88%E4%BD%9C%E6%8C%87%E5%8D%97_%E5%A6%82%E4%BD%95%E6%89%BE%E5%88%B0%E9%9D%A0%E8%B0%B1%E7%9A%84%E5%B8%A6%E8%B4%A7%E8%BE%BE%E4%BA%BA/)
+- [TK广告投放实操：从测试到放量的完整流程](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E5%B9%BF%E5%91%8A%E6%8A%95%E6%94%BE%E5%AE%9E%E6%93%8D_%E4%BB%8E%E6%B5%8B%E8%AF%95%E5%88%B0%E6%94%BE%E9%87%8F%E7%9A%84%E5%AE%8C%E6%95%B4%E6%B5%81%E7%A8%8B/)
+- [TK数据分析工具推荐：免费vs付费怎么选](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7%E6%8E%A8%E8%8D%90_%E5%85%8D%E8%B4%B9vs%E4%BB%98%E8%B4%B9%E6%80%8E%E4%B9%88%E9%80%89/)
+- [TK支付问题解决：新手卖家常见5个坑](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E6%94%AF%E4%BB%98%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3_%E6%96%B0%E6%89%8B%E5%8D%96%E5%AE%B6%E5%B8%B8%E8%A7%815%E4%B8%AA%E5%9D%91/)
+- [TK物流方案对比：海外仓vs直发哪个更划算](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E7%89%A9%E6%B5%81%E6%96%B9%E6%A1%88%E5%AF%B9%E6%AF%94_%E6%B5%B7%E5%A4%96%E4%BB%93vs%E7%9B%B4%E5%8F%91%E5%93%AA%E4%B8%AA%E6%9B%B4%E5%88%92%E7%AE%97/)
+- [TK直播话术模板：新手主播必学的10个技巧](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E7%9B%B4%E6%92%AD%E8%AF%9D%E6%9C%AF%E6%A8%A1%E6%9D%BF_%E6%96%B0%E6%89%8B%E4%B8%BB%E6%92%AD%E5%BF%85%E5%AD%A6%E7%9A%8410%E4%B8%AA%E6%8A%80%E5%B7%A7/)
+- [TK短视频脚本写作：从0到1的完整框架](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E7%9F%AD%E8%A7%86%E9%A2%91%E8%84%9A%E6%9C%AC%E5%86%99%E4%BD%9C_%E4%BB%8E0%E5%88%B01%E7%9A%84%E5%AE%8C%E6%95%B4%E6%A1%86%E6%9E%B6/)
+- [TK选品实操：如何找到高利润低竞争的产品](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E9%80%89%E5%93%81%E5%AE%9E%E6%93%8D_%E5%A6%82%E4%BD%95%E6%89%BE%E5%88%B0%E9%AB%98%E5%88%A9%E6%B6%A6%E4%BD%8E%E7%AB%9E%E4%BA%89%E7%9A%84%E4%BA%A7%E5%93%81/)
+- [TK小店注册全流程：2026年最新避坑指南](https://q413810884-png.github.io/tk-commerce-guide/posts/tk%E5%B0%8F%E5%BA%97%E6%B3%A8%E5%86%8C%E5%85%A8%E6%B5%81%E7%A8%8B_2026%E5%B9%B4%E6%9C%80%E6%96%B0%E9%81%BF%E5%9D%91%E6%8C%87%E5%8D%97/)

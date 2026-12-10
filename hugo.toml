@@ -31,3 +31,14 @@ weight = 30
 [params.analytics]
 [params.analytics.google]
 SiteVerificationTag = "HxyxnBqW-tpJ-ZUysv95px1wXFO3UxZWX_jA4q8GQt8"
+
+[outputFormats]
+[outputFormats.LLMS]
+baseName = "llms"
+isPlainText = true
+mediaType = "text/plain"
+path = ""
+notAlternative = true
+
+[outputs]
+home = ["HTML", "RSS", "JSON", "LLMS"]
